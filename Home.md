@@ -5,4 +5,15 @@
 
 [Downloading Software](http://arduino.cc/en/Main/Software)
 ## Tutorials
-[Arduino Tutorial](http://www.ladyada.net/learn/arduino/)
+[Official Arduino tutorial](http://arduino.cc/en/Guide/HomePage)
+
+[Adafruit Tutorial](http://www.ladyada.net/learn/arduino/)
+
+## Purchasing links:
+[Sparkfun](https://www.sparkfun.com/)
+
+[Adafruit](http://www.adafruit.com/)
+
+[Seeed Studio](http://www.seeedstudio.com/depot/)
+
+[Deal Extreme](http://www.dx.com/)
