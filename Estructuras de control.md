@@ -1,8 +1,3 @@
-##función
-```C++
-void funcionmolona(void){
-}
-```
 ##if
 ```C++
 if (x<5){
