@@ -2,7 +2,7 @@
 ## Contenidos del Curso
 ###[[Instalación y familiarización con el IDE|Instalación y familiarización con el IDE]]
 ###[[Bases de C|Bases de C]]
-###[ejercicios](wiki/Ejercicios)
+###[Ejercicios](wiki/Ejercicios)
 ###[[Programación de la Matriz de LEDs|Programación de la Matriz de LEDs]]
 
 ## Download Links
