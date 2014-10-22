@@ -1,4 +1,5 @@
-# Welcome to Foxize's Arduino Tutorial! ![align=right](http://barcelona.eventoblog.com/wp-content/uploads/2013/04/Foxize-School-EBEBarcelona-300x298.jpeg)
+# Welcome to Foxize's Arduino Tutorial! 
+<a href="url"><img src=http://barcelona.eventoblog.com/wp-content/uploads/2013/04/Foxize-School-EBEBarcelona-300x298.jpeg align="right" height="48" width="48" ></a>
 
 ## Contenidos del Curso
 ###[[Instalación y familiarización con el IDE|Instalación y familiarización con el IDE]]
