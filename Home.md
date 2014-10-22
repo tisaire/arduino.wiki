@@ -2,7 +2,7 @@
 ## Contenidos del Curso
 ###[[Instalación y familiarización con el IDE|Instalación y familiarización con el IDE]]
 ###[[Bases-de-C|Bases-de-C]]
-###[[Ejercicios!|Ejercicios!]]
+###[[Ejercicios|Ejercicios]]
 ###[[Programación de la Matriz de LEDs|Programación de la Matriz de LEDs]]
 ## Download Links
 [Arduino Cheatsheet](https://dlnmh9ip6v2uc.cloudfront.net/learn/materials/8/Arduino_Cheat_Sheet.pdf)
