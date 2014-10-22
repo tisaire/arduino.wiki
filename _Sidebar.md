@@ -1,12 +1,11 @@
-[**HOME**](Home) > [**SNOWPLOW SETUP GUIDE**](Setting-up-Snowplow)
+[**HOME**](Home)
 
 [**Setup Snowplow**](Setting-up-Snowplow)    
 
-- [Step 1: Setup a Collector] (setting-up-a-collector)  
-- [Step 2: Setup a Tracker] (setting-up-a-tracker)  
-- [Step 3: Setup Enrich] (setting-up-enrich)  
-- [Step 4: Setup alternative data stores] (setting-up-alternative-data-stores)  
-- [Step 5: Analyze your data!] (getting-started-analyzing-Snowplow-data)  
+- [Instalación y familiarización con el IDE] (Instalación y familiarización con el IDE)  
+- [Bases de C] (Bases de C)  
+- [Ejercicios] (Ejercicios)  
+- [Programación de la Matriz de LEDs] (Programación de la Matriz de LEDs)  
 
 **Useful resources**  
 
