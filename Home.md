@@ -1,6 +1,6 @@
 # Welcome to Foxize's Arduino Tutorial!
 ## Contenidos del Curso
-###[Instalación y familiarización con el IDE](Instalación y familiarización con el IDE/Instalación y familiarización con el IDE)
+###[[Instalación y familiarización con el IDE|Instalación y familiarización con el IDE]]
 ###[Bases de c][Bases-de-C/Bases-de-C]
 ###[Ejercicios!](Ejercicios!/Ejercicios!)
 ###[Programación de la Matriz de LEDs](wiki/Programación de la Matriz de LEDs)
