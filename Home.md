@@ -3,7 +3,7 @@
 ###[Instalación y familiarización con el IDE](wiki/Instalación y familiarización con el IDE)
 ###[Bases de C](wiki/Bases de C)
 ###[Programación de la Matriz de LEDs](wiki/Programación de la Matriz de LEDs)
-## Download Links:
+## Download Links
 [Arduino Cheatsheet](https://dlnmh9ip6v2uc.cloudfront.net/learn/materials/8/Arduino_Cheat_Sheet.pdf)
 
 [Downloading Software](http://arduino.cc/en/Main/Software)
@@ -12,7 +12,7 @@
 
 [Adafruit Tutorial](http://www.ladyada.net/learn/arduino/)
 
-## Purchasing links:
+## Purchasing links
 [Sparkfun](https://www.sparkfun.com/)
 
 [Adafruit](http://www.adafruit.com/)
