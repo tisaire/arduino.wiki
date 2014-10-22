@@ -1,4 +1,4 @@
-<a href="url"><img src=http://barcelona.eventoblog.com/wp-content/uploads/2013/04/Foxize-School-EBEBarcelona-300x298.jpeg align="right" height="100" width="100" ></a>
+<a href="url"><img src=http://barcelona.eventoblog.com/wp-content/uploads/2013/04/Foxize-School-EBEBarcelona-300x298.jpeg align="right" height="120" width="120" ></a>
 # Welcome to Foxize's Arduino Tutorial! 
 
 
