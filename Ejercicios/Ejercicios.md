@@ -3,7 +3,7 @@ En éste ejemplo introduciremos las funciones, y practicaremos un poco con los i
 ##[[Chit Chat!]]
 Introducción a las librerías, puerto Serie y comunicación con la placa
 ##[[Semáforo]]
-Uso de los puertos para encender y apagar los LEDs, introducción a los Timers.
+Uso de los puertos para encender y apagar los LEDs, introducción a los Timers y a la configuración de los puertos.
 ##[[Matemáticas al poder!]]
 Uso de librerías externas para hacer funciones complejas
 
