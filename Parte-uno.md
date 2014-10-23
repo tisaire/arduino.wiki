@@ -1,1 +1,0 @@
-![](http://arduino.cc/en/uploads/Tutorial/LEDmatrix_schem.png)
