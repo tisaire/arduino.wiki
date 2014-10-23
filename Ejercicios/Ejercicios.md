@@ -4,7 +4,7 @@ En éste ejemplo introduciremos las funciones, y practicaremos un poco con los i
 Introducción a las librerías, puerto Serie y comunicación con la placa
 ##[Matemáticas al poder!](Matemáticas al poder!)
 Uso de librerías externas para hacer funciones complejas
-##[Semáforo](Semáforo)
+##[Coche fantástico](Coche fantástico)
 Uso de los puertos para encender y apagar los LEDs, introducción a los Timers y a la configuración de los puertos.
 
 
