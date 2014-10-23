@@ -1,4 +1,17 @@
+Código extraido de http://www.arduino.cc/en/Tutorial/
+
 ```C++
+/* Knight Rider 1
+ * --------------
+ *
+ * Basically an extension of Blink_LED.
+ *
+ *
+ * (cleft) 2005 K3, Malmo University
+ * @author: David Cuartielles
+ * @hardware: David Cuartielles, Aaron Hallborg
+ */
+
 int pin2 = 2;
 int pin3 = 3;
 int pin4 = 4;
