@@ -9,6 +9,7 @@
 **Conexiones**
 
 Matrix pin no.|Row|Column|Arduino pin number
+---|---|---|---
 1|5|-|13
 2
 7
