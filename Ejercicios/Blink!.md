@@ -20,5 +20,5 @@ Modificar el código para que el LED esté encendido 100 mseg y encendido 900 ms
 **Ejercicio 2.**
 Modificar el código para que el LED esté encendido 50 mseg y encendido 50 mseg
 
-**Ejercicio 3. **
+**Ejercicio 3.**
 Modificar el código para que el LED esté encendido 10 mseg y encendido 10 mseg
