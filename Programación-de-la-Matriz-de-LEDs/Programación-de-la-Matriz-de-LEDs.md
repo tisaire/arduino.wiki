@@ -1,5 +1,5 @@
 #[[Programación de la Matriz de LEDs]]
-##[Parte uno: Conexión de los cables](wiki/Parte uno)
+##[Parte uno: Conexión de los cables](Parte uno)
 ##[Parte dos: Encendido de las columnas](Parte dos)
 ##[Parte tres: POV y encendido de varias columnas](Parte tres)
 ##[Parte cuatro: Primera Letra!](Parte cuatro)
