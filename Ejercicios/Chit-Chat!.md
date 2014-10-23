@@ -1,3 +1,4 @@
+Hello World Básico
 ```C++
 void setup()                    // run once, when the sketch starts
 {
@@ -11,3 +12,11 @@ void loop()                       // run over and over again
                                   // do nothing!
 }
 ```
+**Ejercicio 1.**
+Hacer que escriba Hello world cada segundo
+
+**Ejercicio 2.**
+Hacer que repita lo que has escrito en el terminal
+
+**Ejercicio 3.**
+Hacer que Escriba mensajes diferentes en función de los que escribas en el terminal
