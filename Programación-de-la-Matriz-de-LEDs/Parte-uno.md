@@ -27,6 +27,8 @@ Matrix pin no.|Row|Column|Arduino pin number
 15|-|7|8
 16|-|8|9
 
+**Código de test**
+
 ```C++
 // 2-dimensional array of row pin numbers:
 const int row[8] = {
