@@ -24,6 +24,13 @@ void setup() {
   // initialize the pixel matrix:
   initializePixels();
   //digitalWrite(row[thisRow], LOW);
+
+  //encendemos el led a la posicion 2x2
+  digitalWrite(7, HIGH);
+  digitalWrite(11, LOW);
+  //Encendemos el LED a la posición 4x4
+  digitalWrite(5, HIGH);
+  digitalWrite(3, LOW); 
 }
 
 void loop() {
