@@ -1,4 +1,4 @@
-Ejemplo extraido del Ejemplo Blink.c de arduino
+Ejemplo extraido de Blink.c
 ```C++
 // the setup function runs once when you press reset or power the board
 void setup() {
