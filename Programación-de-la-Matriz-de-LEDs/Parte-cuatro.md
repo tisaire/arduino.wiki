@@ -18,7 +18,7 @@ const int col[8] = {
   6,11,10,3,17,4,8,9  };
 
 // 2-dimensional array of pixels:
-int pixels[8][8];           
+int pixels[8][8]=H;           
 
 // cursor position:
 int x = 5;
@@ -35,9 +35,6 @@ void setup() {
     // the LEDS are off: 
     digitalWrite(col[thisPin], HIGH);    
   }
-  pixels=H;
-
-
 }
 
 void loop() {
