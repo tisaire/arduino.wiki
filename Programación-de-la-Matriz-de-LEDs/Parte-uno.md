@@ -66,13 +66,14 @@ void setup() {
 }
 
 void loop() {
-  for(int i=0;i<8;i++){
-    for (int j=0;j<8;j++){
+  for(int x=0;x<8;x++){
+    for (int y=0;y<8;y++){
       // draw the screen:
       pixels[x][y] = LOW;
       refreshScreen();
-      delay(20);
+      delay(80);
       pixels[x][y] = HIGH;
+      refreshScreen();     
     }
   }
 }
@@ -98,6 +99,5 @@ void refreshScreen() {
     digitalWrite(row[thisRow], LOW);
   }
 }
-
 ```
 
