@@ -2,6 +2,8 @@
 void setup() {
   // initialize the I/O pins as outputs
   //initialize columns
+  
+  
   pinMode(6, OUTPUT);
   pinMode(11, OUTPUT);
   pinMode(10, OUTPUT);
@@ -24,6 +26,11 @@ void setup() {
   // initialize the pixel matrix:
   initializePixels();
   //digitalWrite(row[thisRow], LOW);
+  digitalWrite(2, HIGH);
+  digitalWrite(7, HIGH);
+  digitalWrite(6, LOW);
+  digitalWrite(11, LOW);
+  
 }
 
 void loop() {
@@ -56,7 +63,7 @@ const int row[8] = {
 // 2-dimensional array of column pin numbers:
 const int col[8] = {
   6,11,10,3,17,4,8,9  };
-  
+
 int pixels[8][8];
 
 void refreshScreen() {
