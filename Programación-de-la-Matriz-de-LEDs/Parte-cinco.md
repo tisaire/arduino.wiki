@@ -1,5 +1,7 @@
-#Libreria
+**Libreria**
 [[https://code.google.com/p/arduino-timerone/downloads/detail?name=TimerOne-r11.zip&can=2&q=]]
+
+**Código**
 
 ```C++
 #include "TimerOne.h"
