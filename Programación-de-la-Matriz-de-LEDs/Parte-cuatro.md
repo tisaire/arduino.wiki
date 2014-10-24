@@ -36,12 +36,6 @@ void setup() {
     digitalWrite(col[thisPin], HIGH);    
   }
   pixels=H;
-  // initialize the pixel matrix:
-  for (int x = 0; x < 8; x++) {
-    for (int y = 0; y < 8; y++) {
-      pixels[x][y] = HIGH;
-    }
-  }
 
 
 }
