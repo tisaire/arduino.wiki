@@ -20,3 +20,6 @@ Hacer que repita lo que has escrito en el terminal
 
 **Ejercicio 3.**
 Hacer que Escriba mensajes diferentes en función de los que escribas en el terminal
+
+**Ejercicio 4.**
+Hacer que Escriba mensajes en encriptacion cesar
