@@ -24,4 +24,6 @@
 
 [Seeed Studio](http://www.seeedstudio.com/depot/)
 
+[eBay](http://www.ebay.com/)
+
 [Deal Extreme](http://www.dx.com/)
