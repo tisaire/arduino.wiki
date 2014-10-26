@@ -1,5 +1,10 @@
 Código extraido de http://www.arduino.cc/en/Tutorial/
 
+![](https://importhack.files.wordpress.com/2014/10/ff03e2ohkpx4pmo-medium.gif)
+
+![](https://importhack.files.wordpress.com/2014/10/coche-fantastico.png)
+
+
 ```C++
 /* Knight Rider 1
  * --------------
