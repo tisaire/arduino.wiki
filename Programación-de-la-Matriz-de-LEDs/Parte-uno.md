@@ -27,6 +27,10 @@ Matrix pin no.|Row|Column|Arduino pin number
 15|-|7|8
 16|-|8|9
 
+
+![Esquemático para el display LED](https://importhack.files.wordpress.com/2014/10/unoledmatrix_bb.png)
+
+
 **Código de test**
 
 ```C++
