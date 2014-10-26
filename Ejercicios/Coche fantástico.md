@@ -1,7 +1,9 @@
 Código extraido de http://www.arduino.cc/en/Tutorial/
 
+Conexionado interno de la breadboard (placa protitipado):
 ![](https://importhack.files.wordpress.com/2014/10/ff03e2ohkpx4pmo-medium.gif)
 
+Circuito para el ejercicio:
 ![](https://importhack.files.wordpress.com/2014/10/coche-fantastico.png)
 
 
