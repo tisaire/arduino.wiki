@@ -1,5 +1,4 @@
-<a href="url"><img src=https://importhack.files.wordpress.com/2014/12/icon.png align="right" height="120" width="120" ></a>
-# Welcome to Arduino MADE Course! 
+# Welcome to Arduino Course! 
 
 
 ## Contenidos del Curso
